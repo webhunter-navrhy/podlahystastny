@@ -1,209 +1,292 @@
 {
- "name": "Podlahy Šťastný",
- "domain": "https://www.podlahystastny.cz",
- "tagline": "Podlahy od výběru až po pokládku",
- "phone": "+420 728 252 929",
- "phone_href": "+420728252929",
- "email": "info@podlahystastny.cz",
- "address": "Slavíkova 29",
- "city": "Praha 2 – Vinohrady",
- "zip": "120 00",
- "map": "https://www.google.com/maps/search/?api=1&query=Slav%C3%ADkova+29%2C+120+00+Praha+2",
- "ico": "74119893",
- "dic": "CZ7502200904",
- "facebook": "https://www.facebook.com/195183110595891",
- "hours": [
-  [
-   "Po – Čt",
-   "9:00 – 17:00"
+  "name": "Podlahy Šťastný",
+  "domain": "https://www.podlahystastny.cz",
+  "tagline": "Podlahy od výběru až po pokládku",
+  "phone": "+420 728 252 929",
+  "phone_href": "+420728252929",
+  "email": "info@podlahystastny.cz",
+  "address": "Slavíkova 29",
+  "city": "Praha 2 – Vinohrady",
+  "zip": "120 00",
+  "map": "https://www.google.com/maps/search/?api=1&query=Slav%C3%ADkova+29%2C+120+00+Praha+2",
+  "ico": "74119893",
+  "dic": "CZ7502200904",
+  "facebook": "https://www.facebook.com/195183110595891",
+  "hours": [
+    [
+      "Po – Čt",
+      "9:00 – 17:00"
+    ],
+    [
+      "Pátek",
+      "pouze na domluvě"
+    ]
   ],
-  [
-   "Pátek",
-   "pouze na domluvě"
-  ]
- ],
- "hours_note": "Vždy je pro Vás lepší domluvit si schůzku dopředu, protože můžeme být u zákazníka, na úřadě atd. Děkujeme za pochopení.",
- "people": [
-  {
-   "name": "Josef Šťastný",
-   "role": "majitel",
-   "phone": "+420 728 252 929",
-   "img": "https://www.podlahystastny.cz/wp-content/uploads/2021/01/circle-cropped1.png"
-  },
-  {
-   "name": "Petra Šťastná",
-   "role": "obchodní asistentka",
-   "phone": "+420 727 945 909",
-   "img": "https://www.podlahystastny.cz/wp-content/uploads/2021/01/circle-cropped.png"
-  }
- ],
- "nav": [
-  {
-   "t": "Úvod",
-   "h": "/"
-  },
-  {
-   "t": "O nás",
-   "h": "/o-nas/"
-  },
-  {
-   "t": "Vinylové podlahy",
-   "h": "/podlahy-vinylove/"
-  },
-  {
-   "t": "Dřevěné podlahy",
-   "h": "/drevene-trivrstve-podlahy-menu/"
-  },
-  {
-   "t": "Renovace podlah",
-   "h": "/rekonstrukce-a-renovace-podlah/"
-  },
-  {
-   "t": "Masivní dřevěné podlahy",
-   "h": "/drevene-podlahy-a-parkety/"
-  },
-  {
-   "t": "Korkové podlahy",
-   "h": "/korkove-podlahy/"
-  },
-  {
-   "t": "Laminátové podlahy",
-   "h": "/laminatove-podlahy-menu/"
-  },
-  {
-   "t": "Schodové hrany",
-   "h": "/schodove-hrany/"
-  },
-  {
-   "t": "Reference",
-   "h": "/ukazky-nasi-prace/"
-  },
-  {
-   "t": "Podlahář radí",
-   "h": "/blog/"
-  },
-  {
-   "t": "Kontakt",
-   "h": "/kontakt/"
-  }
- ],
- "nav_more": [],
- "footer_cols": [
-  {
-   "t": "Užitečné informace",
-   "items": [
+  "hours_note": "Vždy je pro Vás lepší domluvit si schůzku dopředu, protože můžeme být u zákazníka, na úřadě atd. Děkujeme za pochopení.",
+  "people": [
     {
-     "t": "Vinylové podlahy",
-     "h": "/podlahy-vinylove/"
+      "name": "Josef Šťastný",
+      "role": "majitel",
+      "phone": "+420 728 252 929",
+      "img": "https://www.podlahystastny.cz/wp-content/uploads/2021/01/circle-cropped1.png"
     },
     {
-     "t": "Masivní dřevěné podlahy",
-     "h": "/drevene-podlahy-a-parkety/"
-    },
-    {
-     "t": "Průmyslové mozaiky",
-     "h": "/drevene-podlahy-a-parkety/masivni-drevene-podlahy-prumyslove-mozaiky/"
-    },
-    {
-     "t": "Dřevěné třívrstvé podlahy",
-     "h": "/drevene-trivrstve-podlahy-menu/"
-    },
-    {
-     "t": "Schodové hrany",
-     "h": "/schodove-hrany/"
-    },
-    {
-     "t": "Schodiště",
-     "h": "/schodiste/"
-    },
-    {
-     "t": "Korkové podlahy",
-     "h": "/korkove-podlahy/"
+      "name": "Petra Šťastná",
+      "role": "obchodní asistentka",
+      "phone": "+420 727 945 909",
+      "img": "https://www.podlahystastny.cz/wp-content/uploads/2021/01/circle-cropped.png"
     }
-   ]
-  },
-  {
-   "t": "Zajímavé informace",
-   "items": [
-    {
-     "t": "O nás",
-     "h": "/o-nas/"
-    },
-    {
-     "t": "Cenová kalkulace",
-     "h": "/cenova-kalkulace/"
-    },
-    {
-     "t": "Péče o podlahy",
-     "h": "/pece-o-podlahu/"
-    },
-    {
-     "t": "Akční nabídka podlah",
-     "h": "/akcni-nabidka-podlah/"
-    },
-    {
-     "t": "Reference",
-     "h": "/ukazky-nasi-prace/"
-    },
-    {
-     "t": "Podlahář radí",
-     "h": "/blog/"
-    },
-    {
-     "t": "Kontakt",
-     "h": "/kontakt/"
-    }
-   ]
-  }
- ],
- "sister": [
-  {
-   "t": "Interiérové dveře Vasco Doors",
-   "h": "https://interierove-dvere-praha.cz/"
-  },
-  {
-   "t": "Terasy z dřevoplastu a dřeva",
-   "h": "https://www.terasy-drevoplast.cz/"
-  },
-  {
-   "t": "Servis dveří",
-   "h": "https://www.servisdvere.cz/"
-  },
-  {
-   "t": "Podlahy Floorify",
-   "h": "https://www.podlahyfloorify.cz/"
-  },
-  {
-   "t": "Masivní dřevěné podlahy",
-   "h": "https://www.masivnidrevenepodlahy.cz/"
-  },
-  {
-   "t": "Profi terasy Praha",
-   "h": "https://www.profiterasypraha.cz/"
-  }
- ],
- "kontakt": {
-  "h2": "Podlahové studio Šťastný",
-  "lead": "Podlahu si nevyberete očima. Musíte si na ni sáhnout!",
-  "p": [
-   "Zveme vás do našeho studia, kde se podlahy nejen vystavují, ale hlavně osahávají. Chceme, abyste cítili rozdíl mezi dřevem, vinylem nebo korkem – protože správná podlaha není jen o vzhledu, ale i o pocitu pod nohama.",
-   "Najdete nás v centru Prahy, jen 5 minut chůze od Jiřího z Poděbrad. Přijďte si s námi popovídat, všechno vám vysvětlíme, ukážeme a klidně i uděláme kávu. Schůzka je nezávazná – slibujeme, že vás do ničeho nebudeme tlačit (maximálně do pohodlného křesla).",
-   "Těšíme se na každého návštěvníka, zpětnou vazbu i pochvalu. A pokud nás rozesmějete, možná dostanete i magnetku zdarma! 😊"
   ],
-  "notice": "",
-  "img": "https://www.podlahystastny.cz/wp-content/uploads/2021/02/IMG_6395.jpg"
- },
- "removed": {
-  "/drevene-trivrstve-podlahy-menu/drevene-podlahy-moland/": "/drevene-trivrstve-podlahy-menu/",
-  "/podlahy-vinylove/vinylove-podlahy-lepene/ter-hurne-luxusni-vinylove-dilce/": "/podlahy-vinylove/vinylove-podlahy-lepene/",
-  "/podlahy-vinylove/vinylove-plovouci-podlahy/vinylove-dilce-ter-hurne/": "/podlahy-vinylove/vinylove-plovouci-podlahy/",
-  "/podlahy-vinylove/vinylove-podlahy-lepene/tarkett-vinylove-dilce/": "/podlahy-vinylove/vinylove-podlahy-lepene/",
-  "/podlahy-vinylove/vinylove-podlahy-lepene/vinylove-lepene-podlahy-amtico-first/": "/podlahy-vinylove/vinylove-podlahy-lepene/",
-  "/barlinek-parkety/": "/drevene-trivrstve-podlahy-menu/drevene-vrstvene-podlahy-barlinek/stromecek-chevron/",
-  "/drevene-trivrstve-podlahy-menu/stastny-wood/": "/drevene-trivrstve-podlahy-esco/",
-  "/masivni-drevene-podlahy/": "/drevene-podlahy-a-parkety/",
-  "/drevene-podlahy-a-parkety/masivni-drevene-podlahy/": "/drevene-podlahy-a-parkety/",
-  "/ukazky-nasi-prace/ukazka-korkove-podlahy/ke-stazeni/": "/ukazky-nasi-prace/ukazka-korkove-podlahy/",
-  "/drevene-terasy/": "https://www.terasy-drevoplast.cz/"
- }
+  "nav": [
+    {
+      "t": "Úvod",
+      "h": "/"
+    },
+    {
+      "t": "O nás",
+      "h": "/o-nas/"
+    },
+    {
+      "t": "Vinylové podlahy",
+      "h": "/podlahy-vinylove/"
+    },
+    {
+      "t": "Dřevěné podlahy",
+      "h": "/drevene-trivrstve-podlahy-menu/"
+    },
+    {
+      "t": "Renovace podlah",
+      "h": "/rekonstrukce-a-renovace-podlah/"
+    },
+    {
+      "t": "Masivní dřevěné podlahy",
+      "h": "/drevene-podlahy-a-parkety/"
+    },
+    {
+      "t": "Korkové podlahy",
+      "h": "/korkove-podlahy/"
+    },
+    {
+      "t": "Laminátové podlahy",
+      "h": "/laminatove-podlahy-menu/"
+    },
+    {
+      "t": "Schodové hrany",
+      "h": "/schodove-hrany/"
+    },
+    {
+      "t": "Reference",
+      "h": "/ukazky-nasi-prace/"
+    },
+    {
+      "t": "Podlahář radí",
+      "h": "/blog/"
+    },
+    {
+      "t": "Kontakt",
+      "h": "/kontakt/"
+    }
+  ],
+  "nav_more": [],
+  "footer_cols": [
+    {
+      "t": "Užitečné informace",
+      "items": [
+        {
+          "t": "Vinylové podlahy",
+          "h": "/podlahy-vinylove/"
+        },
+        {
+          "t": "Masivní dřevěné podlahy",
+          "h": "/drevene-podlahy-a-parkety/"
+        },
+        {
+          "t": "Průmyslové mozaiky",
+          "h": "/drevene-podlahy-a-parkety/masivni-drevene-podlahy-prumyslove-mozaiky/"
+        },
+        {
+          "t": "Dřevěné třívrstvé podlahy",
+          "h": "/drevene-trivrstve-podlahy-menu/"
+        },
+        {
+          "t": "Schodové hrany",
+          "h": "/schodove-hrany/"
+        },
+        {
+          "t": "Schodiště",
+          "h": "/schodiste/"
+        },
+        {
+          "t": "Korkové podlahy",
+          "h": "/korkove-podlahy/"
+        }
+      ]
+    },
+    {
+      "t": "Zajímavé informace",
+      "items": [
+        {
+          "t": "O nás",
+          "h": "/o-nas/"
+        },
+        {
+          "t": "Cenová kalkulace",
+          "h": "/cenova-kalkulace/"
+        },
+        {
+          "t": "Péče o podlahy",
+          "h": "/pece-o-podlahu/"
+        },
+        {
+          "t": "Akční nabídka podlah",
+          "h": "/akcni-nabidka-podlah/"
+        },
+        {
+          "t": "Reference",
+          "h": "/ukazky-nasi-prace/"
+        },
+        {
+          "t": "Podlahář radí",
+          "h": "/blog/"
+        },
+        {
+          "t": "Kontakt",
+          "h": "/kontakt/"
+        }
+      ]
+    }
+  ],
+  "sister": [
+    {
+      "t": "Interiérové dveře Vasco Doors",
+      "h": "https://interierove-dvere-praha.cz/"
+    },
+    {
+      "t": "Terasy z dřevoplastu a dřeva",
+      "h": "https://www.terasy-drevoplast.cz/"
+    },
+    {
+      "t": "Servis dveří",
+      "h": "https://www.servisdvere.cz/"
+    },
+    {
+      "t": "Podlahy Floorify",
+      "h": "https://www.podlahyfloorify.cz/"
+    },
+    {
+      "t": "Masivní dřevěné podlahy",
+      "h": "https://www.masivnidrevenepodlahy.cz/"
+    },
+    {
+      "t": "Profi terasy Praha",
+      "h": "https://www.profiterasypraha.cz/"
+    }
+  ],
+  "kontakt": {
+    "h2": "Podlahové studio Šťastný",
+    "lead": "Podlahu si nevyberete očima. Musíte si na ni sáhnout!",
+    "p": [
+      "Zveme vás do našeho studia, kde se podlahy nejen vystavují, ale hlavně osahávají. Chceme, abyste cítili rozdíl mezi dřevem, vinylem nebo korkem – protože správná podlaha není jen o vzhledu, ale i o pocitu pod nohama.",
+      "Najdete nás v centru Prahy, jen 5 minut chůze od Jiřího z Poděbrad. Přijďte si s námi popovídat, všechno vám vysvětlíme, ukážeme a klidně i uděláme kávu. Schůzka je nezávazná – slibujeme, že vás do ničeho nebudeme tlačit (maximálně do pohodlného křesla).",
+      "Těšíme se na každého návštěvníka, zpětnou vazbu i pochvalu. A pokud nás rozesmějete, možná dostanete i magnetku zdarma! 😊"
+    ],
+    "notice": "",
+    "img": "https://www.podlahystastny.cz/wp-content/uploads/2021/02/IMG_6395.jpg"
+  },
+  "removed": {
+    "/drevene-trivrstve-podlahy-menu/drevene-podlahy-moland/": "/drevene-trivrstve-podlahy-menu/",
+    "/podlahy-vinylove/vinylove-podlahy-lepene/ter-hurne-luxusni-vinylove-dilce/": "/podlahy-vinylove/vinylove-podlahy-lepene/",
+    "/podlahy-vinylove/vinylove-plovouci-podlahy/vinylove-dilce-ter-hurne/": "/podlahy-vinylove/vinylove-plovouci-podlahy/",
+    "/podlahy-vinylove/vinylove-podlahy-lepene/tarkett-vinylove-dilce/": "/podlahy-vinylove/vinylove-podlahy-lepene/",
+    "/podlahy-vinylove/vinylove-podlahy-lepene/vinylove-lepene-podlahy-amtico-first/": "/podlahy-vinylove/vinylove-podlahy-lepene/",
+    "/barlinek-parkety/": "/drevene-trivrstve-podlahy-menu/drevene-vrstvene-podlahy-barlinek/stromecek-chevron/",
+    "/drevene-trivrstve-podlahy-menu/stastny-wood/": "/drevene-trivrstve-podlahy-esco/",
+    "/masivni-drevene-podlahy/": "/drevene-podlahy-a-parkety/",
+    "/drevene-podlahy-a-parkety/masivni-drevene-podlahy/": "/drevene-podlahy-a-parkety/",
+    "/ukazky-nasi-prace/ukazka-korkove-podlahy/ke-stazeni/": "/ukazky-nasi-prace/ukazka-korkove-podlahy/",
+    "/drevene-terasy/": "https://www.terasy-drevoplast.cz/",
+    "/cenova-kalkulace-dvere/": "https://interierove-dvere-praha.cz/cenova-kalkulace-dvere/",
+    "/interierove-dvere/": "https://interierove-dvere-praha.cz/",
+    "/interierove-dvere/celosklenene-dvere/": "https://interierove-dvere-praha.cz/dvere-interierove/",
+    "/interierove-dvere/dvere-interierove/": "https://interierove-dvere-praha.cz/dvere-interierove/",
+    "/interierove-dvere/kovani/": "https://interierove-dvere-praha.cz/kovani/",
+    "/interierove-dvere/oblozkove-zarubne/": "https://interierove-dvere-praha.cz/oblozkove-zarubne/",
+    "/interierove-dvere/posuvne-dvere/": "https://interierove-dvere-praha.cz/dvere-posuvne/",
+    "/venkovni-terasy/": "https://www.terasy-drevoplast.cz/",
+    "/venkovni-terasy/drevene-terasy/": "https://www.terasy-drevoplast.cz/terasy/drevene-terasy/",
+    "/venkovni-terasy/wpc-terasy/": "https://www.terasy-drevoplast.cz/wpc-terasy/",
+    "/ukazky-nasi-prace/ukazka-kamenny-koberec/": "https://www.terasy-drevoplast.cz/terasy/kamenny-koberec/",
+    "/ukazky-nasi-prace/ukazka-terasy-z-drevoplastu-wpc/": "https://www.terasy-drevoplast.cz/wpc-terasy/",
+    "/ukazky-nasi-prace/ukazka-terasy-ze-dreva/": "https://www.terasy-drevoplast.cz/terasy/drevene-terasy/",
+    "/drevene-dvouvrstve-podlahy/": "/drevene-trivrstve-podlahy-menu/",
+    "/drevene-trivrstve-podlahy-menu/haro/": "/drevene-trivrstve-podlahy-menu/",
+    "/drevene-trivrstve-podlahy-menu/kahrs/": "/drevene-trivrstve-podlahy-menu/",
+    "/drevene-trivrstve-podlahy-menu/weitzer-parkett/": "/drevene-trivrstve-podlahy-menu/",
+    "/gerflor-senso-20-lock/": "/podlahy-vinylove/vinylove-plovouci-podlahy/",
+    "/gerflor-virtuo-30-clic/": "/podlahy-vinylove/vinylove-plovouci-podlahy/",
+    "/gerflor-virtuo-55-clic/": "/podlahy-vinylove/vinylove-plovouci-podlahy/",
+    "/podlahy-vinylove/vinylove-plovouci-podlahy/expona-clic-19-db/": "/podlahy-vinylove/vinylove-plovouci-podlahy/",
+    "/podlahy-vinylove/vinylove-plovouci-podlahy/fatraclick/": "/podlahy-vinylove/vinylove-plovouci-podlahy/",
+    "/podlahy-vinylove/vinylove-plovouci-podlahy/floover/": "/podlahy-vinylove/vinylove-plovouci-podlahy/",
+    "/podlahy-vinylove/vinylove-plovouci-podlahy/vinylove-podlahy-haro/": "/podlahy-vinylove/vinylove-plovouci-podlahy/",
+    "/podlahy-vinylove/vinylove-podlahy-lepene/amtico-spacia-parquet/": "/podlahy-vinylove/vinylove-podlahy-lepene/",
+    "/podlahy-vinylove/vinylove-podlahy-lepene/gerflor-creation-40/": "/podlahy-vinylove/vinylove-podlahy-lepene/",
+    "/podlahy-vinylove/vinylove-podlahy-lepene/gerflor-creation-55/": "/podlahy-vinylove/vinylove-podlahy-lepene/",
+    "/podlahy-vinylove/vinylove-podlahy-lepene/gerflor/": "/podlahy-vinylove/vinylove-podlahy-lepene/",
+    "/podlahy-vinylove/vinylove-podlahy-lepene/imperio/": "/podlahy-vinylove/vinylove-podlahy-lepene/",
+    "/podlahy-vinylove/vinylove-podlahy-lepene/vinylove-podlahy-thermofix/": "/podlahy-vinylove/vinylove-podlahy-lepene/",
+    "/luxusni-vinylove-podlahy-oneflor/": "/podlahy-vinylove/",
+    "/gumova-dlazba/": "/",
+    "/i-poradna/": "/blog/",
+    "/korkove-obklady/": "/korkove-podlahy/korkove-obklady/",
+    "/korkove-podlahy-menu/corkline-plovouci-podlahy/": "/korkove-podlahy-menu/",
+    "/naradi-a-prislusenstvi-pro-natirani/": "/pece-o-podlahu/",
+    "/ochrana-osobnich-udaju/": "/img/files/ochrana-osobnich-udaju.pdf",
+    "/samonivelacni-sterka/": "/montaz-podlahy/"
+  },
+  "related": {
+    "/podlahy-vinylove/vinylove-plovouci-podlahy/": [
+      "/podlahy-vinylove/vinylove-plovouci-podlahy/creation-30-rigid-solid-clic/",
+      "/podlahy-vinylove/vinylove-plovouci-podlahy/creation-40-rigid-solid-clic/",
+      "/podlahy-vinylove/vinylove-plovouci-podlahy/creation-55-rigid-solid-clic/",
+      "/podlahy-vinylove/vinylove-plovouci-podlahy/karndean/",
+      "/podlahy-vinylove/vinylove-plovouci-podlahy/vinylove-podlahy-na-hdf/"
+    ],
+    "/podlahy-vinylove/celovinylove-podlahy/podlahy-vinylove-floorify/": [
+      "/boards-klasicky-format/",
+      "/boards-velky-format/",
+      "/boards-xl/",
+      "/tiles-velky-format/",
+      "/videa-floorify/"
+    ],
+    "/podlahy-vinylove/celovinylove-podlahy/": [
+      "/afirmax-biclick/"
+    ],
+    "/drevene-podlahy-a-parkety/": [
+      "/drevene-podlahy-a-parkety/masivni-podlahy-kolonial/",
+      "/drevene-podlahy-a-parkety/masivni-podlahy-moravia-kolonial/",
+      "/drevene-podlahy-a-parkety/siroka-podlahova-prkna/"
+    ],
+    "/drevene-trivrstve-podlahy-menu/": [
+      "/natapeni-drevene-trivrstve-podlah/",
+      "/udrzba-drevene-trivrstve-podlahy/"
+    ],
+    "/pece-o-podlahu/": [
+      "/udrzba-drevene-trivrstve-podlahy/",
+      "/natapeni-drevene-trivrstve-podlah/",
+      "/podlahar-radi/"
+    ],
+    "/blog/": [
+      "/podlahar-radi/"
+    ],
+    "/schodove-hrany/": [
+      "/realizace-schodovych-hran/"
+    ],
+    "/rekonstrukce-a-renovace-podlah/": [
+      "/renovace-starych-podlah-parkety-a-masivni-prkna/"
+    ],
+    "/dekory/": [
+      "/dekoracni-obkladove-panely/"
+    ]
+  }
 }

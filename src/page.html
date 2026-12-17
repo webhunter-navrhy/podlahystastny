@@ -61,6 +61,10 @@
         <h2>V této sekci</h2>
         <div class="cards">{% for c in P.children %}<a class="card" href="{{ L(c.path) }}">{% if c.thumb %}<figure>{{ pic(c.thumb, c.title) }}</figure>{% endif %}<div><h3>{{ c.title }}</h3>{% if c.excerpt %}<p>{{ c.excerpt }}</p>{% endif %}<span class="link">Zobrazit <span class="arr">→</span></span></div></a>{% endfor %}</div>
       {% endif %}
+      {% if P.related %}
+        <h2>Další stránky v této sekci</h2>
+        <div class="cards">{% for c in P.related %}<a class="card" href="{{ L(c.path) }}">{% if c.thumb %}<figure>{{ pic(c.thumb, c.title) }}</figure>{% endif %}<div><h3>{{ c.title }}</h3>{% if c.excerpt %}<p>{{ c.excerpt }}</p>{% endif %}<span class="link">Zobrazit <span class="arr">→</span></span></div></a>{% endfor %}</div>
+      {% endif %}
       {% if P.reviews %}
         <h2>{{ P.reviews.h2 }}</h2>
         <div class="quotes">{% for r in P.reviews['items'] %}<figure class="quote"><blockquote>„{{ r.q }}“</blockquote><figcaption>{{ r.a }}</figcaption></figure>{% endfor %}</div>
