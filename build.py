@@ -257,6 +257,9 @@ for old, target in REMOVED.items():
 for f in ('PEDROSS-katalog.pdf', 'brozura-afirmax-biclick.pdf', 'cenik-podlahy-CZ-korek.pdf'):
     if os.path.exists(os.path.join(ROOT, 'img', 'files', f)): shutil.copy(os.path.join(ROOT, 'img', 'files', f), os.path.join(OUT, f))
 
+# soubory do kořene webu (ověření Google Search Console – klient ho potřebuje, 19. 12. 2026)
+for f in os.listdir(os.path.join(ROOT, 'koren')): shutil.copy(os.path.join(ROOT, 'koren', f), os.path.join(OUT, f))
+
 # 404
 R = '/' if LIVE else '/podlahystastny/'; L = make_L(R)
 P404 = {'path': '/404/', 'title': 'Stránka nenalezena', 'blocks': [{'t': 'p', 'h': 'Tuto stránku jsme nenašli. Zkuste prosím <a href="' + R + '">úvodní stránku</a> nebo nás kontaktujte.'}], 'lead': None, 'cover': None, 'crumbs': [], 'section': None, 'children': [], 'empty_note': None}
